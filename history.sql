@@ -2253,6 +2253,32 @@ INSERT INTO "gmp_observations" VALUES(2239,64,'ipocracker','2026-11-30 16:21:00.
 INSERT INTO "gmp_observations" VALUES(2240,59,'ipocracker','2026-11-30 16:34:00.000000',17.5,'https://ipocracker.com/ipo-gmp/monomark-engineering','2026-12-01 02:49:09.702720');
 INSERT INTO "gmp_observations" VALUES(2241,66,'ipocracker','2026-11-30 18:23:00.000000',166,'https://ipocracker.com/ipo-gmp/encube-ethicals','2026-12-01 02:49:09.703150');
 INSERT INTO "gmp_observations" VALUES(2242,57,'ipocracker','2026-11-30 18:23:00.000000',45,'https://ipocracker.com/ipo-gmp/integris-medtech','2026-12-01 02:49:09.703857');
+INSERT INTO "gmp_observations" VALUES(2243,69,'iporise','2026-12-01 22:56:06.192314',56,'https://www.iporise.com/ipo/tmc-transformers-india-ipo/gmp','2026-12-01 22:56:13.896507');
+INSERT INTO "gmp_observations" VALUES(2244,57,'iporise','2026-12-01 22:56:06.192314',24,'https://www.iporise.com/ipo/integris-medtech-ipo/gmp','2026-12-01 22:56:13.897880');
+INSERT INTO "gmp_observations" VALUES(2245,66,'iporise','2026-12-01 22:56:06.192314',176,'https://www.iporise.com/ipo/encube-ethicals-ipo/gmp','2026-12-01 22:56:13.898873');
+INSERT INTO "gmp_observations" VALUES(2246,65,'iporise','2026-12-01 22:56:06.192314',3,'https://www.iporise.com/ipo/vishwas-refoils-consumer-ipo/gmp','2026-12-01 22:56:13.899778');
+INSERT INTO "gmp_observations" VALUES(2247,64,'iporise','2026-12-01 22:56:06.192314',2,'https://www.iporise.com/ipo/swara-baby-ipo/gmp','2026-12-01 22:56:13.901634');
+INSERT INTO "gmp_observations" VALUES(2248,59,'iporise','2026-12-01 22:56:06.192314',15,'https://www.iporise.com/ipo/monomark-engineering-india-ipo/gmp','2026-12-01 22:56:13.902555');
+INSERT INTO "gmp_observations" VALUES(2249,60,'iporise','2026-12-01 22:56:06.192314',26,'https://www.iporise.com/ipo/a-j-packaging-ipo/gmp','2026-12-01 22:56:13.903431');
+INSERT INTO "gmp_observations" VALUES(2250,61,'iporise','2026-12-01 22:56:06.192314',34,'https://www.iporise.com/ipo/matangi-rubber-ipo/gmp','2026-12-01 22:56:13.904293');
+INSERT INTO "gmp_observations" VALUES(2251,63,'iporise','2026-12-01 22:56:06.192314',0,'https://www.iporise.com/ipo/airpro-technology-ipo/gmp','2026-12-01 22:56:13.905356');
+INSERT INTO "gmp_observations" VALUES(2252,58,'iporise','2026-12-01 22:56:06.192314',1.25,'https://www.iporise.com/ipo/foodlink-fb-holdings-india-ipo/gmp','2026-12-01 22:56:13.906237');
+INSERT INTO "gmp_observations" VALUES(2253,56,'iporise','2026-12-01 22:56:06.192314',1,'https://www.iporise.com/ipo/shree-siddhivinayak-greentech-industries-ipo/gmp','2026-12-01 22:56:13.907134');
+INSERT INTO "gmp_observations" VALUES(2254,55,'iporise','2026-12-01 22:56:06.192314',0.75,'https://www.iporise.com/ipo/mahanadi-coalfields-ipo/gmp','2026-12-01 22:56:13.908257');
+INSERT INTO "gmp_observations" VALUES(2255,53,'iporise','2026-12-01 22:56:06.192314',21,'https://www.iporise.com/ipo/watrana-rentals-ipo/gmp','2026-12-01 22:56:13.909142');
+INSERT INTO "gmp_observations" VALUES(2256,54,'iporise','2026-12-01 22:56:06.192314',17,'https://www.iporise.com/ipo/crystal-crop-protection-ipo/gmp','2026-12-01 22:56:13.910025');
+INSERT INTO "gmp_observations" VALUES(2257,33,'iporise','2026-12-01 22:56:06.192314',1,'https://www.iporise.com/ipo/vedant-poly-fabs-ipo/gmp','2026-12-01 22:56:13.910872');
+INSERT INTO "gmp_observations" VALUES(2258,34,'iporise','2026-12-01 22:56:06.192314',111,'https://www.iporise.com/ipo/maxwell-engineering-solutions-ipo/gmp','2026-12-01 22:56:13.911802');
+INSERT INTO "gmp_observations" VALUES(2259,35,'iporise','2026-12-01 22:56:06.192314',0,'https://www.iporise.com/ipo/vectras-enprocon-ipo/gmp','2026-12-01 22:56:13.912695');
+INSERT INTO "gmp_observations" VALUES(2260,36,'iporise','2026-12-01 22:56:06.192314',40,'https://www.iporise.com/ipo/hgs-india-ipo/gmp','2026-12-01 22:56:13.913561');
+INSERT INTO "gmp_observations" VALUES(2261,61,'ipocracker','2026-12-01 04:26:00.000000',34,'https://ipocracker.com/ipo-gmp/matangi-rubber','2026-12-01 22:56:13.933700');
+INSERT INTO "gmp_observations" VALUES(2262,64,'ipocracker','2026-12-01 16:35:00.000000',1,'https://ipocracker.com/ipo-gmp/swara-baby-products','2026-12-01 22:56:13.935003');
+INSERT INTO "gmp_observations" VALUES(2263,59,'ipocracker','2026-12-01 11:33:00.000000',15,'https://ipocracker.com/ipo-gmp/monomark-engineering','2026-12-01 22:56:13.936600');
+INSERT INTO "gmp_observations" VALUES(2264,66,'ipocracker','2026-12-01 16:35:00.000000',180,'https://ipocracker.com/ipo-gmp/encube-ethicals','2026-12-01 22:56:13.937519');
+INSERT INTO "gmp_observations" VALUES(2265,69,'ipocracker','2026-12-01 19:33:00.000000',25,'https://ipocracker.com/ipo-gmp/tmc-transformers','2026-12-01 22:56:13.939686');
+INSERT INTO "gmp_observations" VALUES(2266,57,'ipocracker','2026-12-01 16:35:00.000000',22,'https://ipocracker.com/ipo-gmp/integris-medtech','2026-12-01 22:56:13.940954');
+INSERT INTO "gmp_observations" VALUES(2267,63,'ipocracker','2026-12-01 03:28:00.000000',1.5,'https://ipocracker.com/ipo-gmp/airpro-technology','2026-12-01 22:56:13.942192');
+INSERT INTO "gmp_observations" VALUES(2268,58,'ipocracker','2026-12-01 04:26:00.000000',1.25,'https://ipocracker.com/ipo-gmp/foodlink-fb-holdings','2026-12-01 22:56:13.943763');
 CREATE TABLE ipos (
 	id INTEGER NOT NULL, 
 	slug VARCHAR(180) NOT NULL, 
@@ -2301,10 +2327,10 @@ INSERT INTO "ipos" VALUES(29,'propshop-events','Propshop Events','sme','listed',
 INSERT INTO "ipos" VALUES(30,'advance-technoforge','Advance Technoforge','sme','listed',NULL,NULL,NULL,NULL,NULL,NULL,'2026-08-10 17:43:57.744977','2026-08-10 17:43:57.744978');
 INSERT INTO "ipos" VALUES(31,'dhanwel-hybrid-seeds','Dhanwel Hybrid Seeds','sme','upcoming',95,99,NULL,NULL,NULL,NULL,'2026-08-10 17:43:57.751906','2026-08-10 18:04:02.734316');
 INSERT INTO "ipos" VALUES(32,'skytech-infinite-platform','Skytech Infinite Platform','sme','upcoming',NULL,NULL,NULL,'2026-08-14','2026-08-18','2026-08-21','2026-08-10 18:04:02.673296','2026-08-10 18:04:02.673543');
-INSERT INTO "ipos" VALUES(33,'vedant-poly-fabs','Vedant Poly Fabs','sme','listed',94,94,NULL,'2026-11-02','2026-11-04','2026-11-09','2026-11-01 21:08:40.535719','2026-12-01 02:49:09.686842');
-INSERT INTO "ipos" VALUES(34,'maxwell-engineering-solutions','Maxwell Engineering Solutions','sme','listed',158,158,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.538366','2026-12-01 02:49:09.687327');
-INSERT INTO "ipos" VALUES(35,'vectras-enprocon','Vectras Enprocon','sme','listed',105,105,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.539461','2026-12-01 02:49:09.687753');
-INSERT INTO "ipos" VALUES(36,'hgs-india','Hgs (India)','sme','listed',120,120,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.540454','2026-12-01 02:49:09.688183');
+INSERT INTO "ipos" VALUES(33,'vedant-poly-fabs','Vedant Poly Fabs','sme','listed',94,94,NULL,'2026-11-02','2026-11-04','2026-11-09','2026-11-01 21:08:40.535719','2026-12-01 22:56:13.910263');
+INSERT INTO "ipos" VALUES(34,'maxwell-engineering-solutions','Maxwell Engineering Solutions','sme','listed',158,158,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.538366','2026-12-01 22:56:13.911183');
+INSERT INTO "ipos" VALUES(35,'vectras-enprocon','Vectras Enprocon','sme','listed',105,105,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.539461','2026-12-01 22:56:13.912078');
+INSERT INTO "ipos" VALUES(36,'hgs-india','Hgs (India)','sme','listed',120,120,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.540454','2026-12-01 22:56:13.912961');
 INSERT INTO "ipos" VALUES(37,'johnsoncab-electricals','Johnsoncab Electricals','sme','listed',200,200,NULL,'2026-10-30','2026-11-03','2026-11-06','2026-11-01 21:08:40.541365','2026-12-01 02:49:09.688599');
 INSERT INTO "ipos" VALUES(38,'antala-industries','Antala Industries','sme','listed',67,67,NULL,'2026-10-29','2026-11-05','2026-11-11','2026-11-01 21:08:40.542308','2026-12-01 02:49:09.689004');
 INSERT INTO "ipos" VALUES(39,'bombay-coated-and-special-steels','Bombay Coated & Special Steels','mainboard','listed',82,82,NULL,'2026-10-29','2026-11-02','2026-11-05','2026-11-01 21:08:40.543216','2026-12-01 02:49:09.689422');
@@ -2321,21 +2347,23 @@ INSERT INTO "ipos" VALUES(49,'jio-platforms','Jio Platforms','mainboard','listed
 INSERT INTO "ipos" VALUES(50,'tonbo-imaging-india','Tonbo Imaging India','mainboard','listed',700,700,NULL,'2026-10-15','2026-10-19','2026-10-23','2026-11-01 21:08:40.552579','2026-11-13 23:45:14.215839');
 INSERT INTO "ipos" VALUES(51,'sahajanand-medical-technologies','Sahajanand Medical Technologies','mainboard','listed',344,344,NULL,'2026-10-15','2026-10-19','2026-10-23','2026-11-01 21:08:40.553433','2026-11-12 23:46:42.358073');
 INSERT INTO "ipos" VALUES(52,'shellz-india','Shellz India','sme','listed',179,179,NULL,'2026-10-15','2026-10-19','2026-10-23','2026-11-01 21:08:40.554292','2026-11-12 23:46:42.358691');
-INSERT INTO "ipos" VALUES(53,'watrana-rentals','Watrana Rentals','sme','listed',245,245,NULL,'2026-11-19','2026-11-23','2026-11-27','2026-11-13 07:00:27.487858','2026-12-01 02:49:09.685936');
-INSERT INTO "ipos" VALUES(54,'crystal-crop-protection','Crystal Crop Protection','mainboard','listed',272,272,NULL,'2026-11-18','2026-11-20','2026-11-26','2026-11-13 07:00:27.490263','2026-12-01 02:49:09.686388');
-INSERT INTO "ipos" VALUES(55,'mahanadi-coalfields','Mahanadi Coalfields','mainboard','listed',136,136,NULL,'2026-11-19','2026-11-23','2026-11-27','2026-11-14 06:50:16.467991','2026-12-01 02:49:09.685491');
-INSERT INTO "ipos" VALUES(56,'shree-siddhivinayak-greentech-industries','Shree Siddhivinayak Greentech Industries','sme','closed',130,142,NULL,'2026-11-25','2026-11-27','2026-12-02','2026-11-19 10:34:08.099208','2026-12-01 02:49:09.704841');
-INSERT INTO "ipos" VALUES(57,'integris-medtech','Integris Medtech','mainboard','upcoming',450,473,NULL,'2026-12-04','2026-12-08','2026-12-11','2026-11-20 13:21:36.481871','2026-12-01 02:49:09.703563');
-INSERT INTO "ipos" VALUES(58,'foodlink-f-and-b-holdings-india','Foodlink F&B Holdings','mainboard','closed',181,191,NULL,'2026-11-26','2026-11-30','2026-12-03','2026-11-20 13:21:36.484370','2026-12-01 02:49:09.704533');
-INSERT INTO "ipos" VALUES(59,'monomark-engineering-india','Monomark Engineering','mainboard','upcoming',60,65,NULL,'2026-12-02','2026-12-04','2026-12-09','2026-11-23 07:57:22.192129','2026-12-01 02:49:09.702406');
-INSERT INTO "ipos" VALUES(60,'a-j-packaging','A J Packaging','sme','open',175,180,NULL,'2026-12-01','2026-12-03','2026-12-08','2026-11-23 07:57:22.195644','2026-12-01 02:49:09.700530');
-INSERT INTO "ipos" VALUES(61,'matangi-rubber','Matangi Rubber','mainboard','open',163,172,NULL,'2026-12-01','2026-12-03','2026-12-08','2026-11-23 07:57:22.196707','2026-12-01 02:49:09.701193');
+INSERT INTO "ipos" VALUES(53,'watrana-rentals','Watrana Rentals','sme','listed',245,245,NULL,'2026-11-19','2026-11-23','2026-11-27','2026-11-13 07:00:27.487858','2026-12-01 22:56:13.908510');
+INSERT INTO "ipos" VALUES(54,'crystal-crop-protection','Crystal Crop Protection','mainboard','listed',272,272,NULL,'2026-11-18','2026-11-20','2026-11-26','2026-11-13 07:00:27.490263','2026-12-01 22:56:13.909409');
+INSERT INTO "ipos" VALUES(55,'mahanadi-coalfields','Mahanadi Coalfields','mainboard','listed',136,136,NULL,'2026-11-19','2026-11-23','2026-11-27','2026-11-14 06:50:16.467991','2026-12-01 22:56:13.907425');
+INSERT INTO "ipos" VALUES(56,'shree-siddhivinayak-greentech-industries','Shree Siddhivinayak Greentech Industries','sme','closed',142,142,NULL,'2026-11-25','2026-11-27','2026-12-02','2026-11-19 10:34:08.099208','2026-12-01 22:56:13.906502');
+INSERT INTO "ipos" VALUES(57,'integris-medtech','Integris Medtech','mainboard','upcoming',450,473,NULL,'2026-12-04','2026-12-08','2026-12-11','2026-11-20 13:21:36.481871','2026-12-01 22:56:13.940336');
+INSERT INTO "ipos" VALUES(58,'foodlink-f-and-b-holdings-india','Foodlink F&B Holdings','mainboard','closed',181,191,NULL,'2026-11-26','2026-11-30','2026-12-03','2026-11-20 13:21:36.484370','2026-12-01 22:56:13.943046');
+INSERT INTO "ipos" VALUES(59,'monomark-engineering-india','Monomark Engineering','mainboard','open',60,65,NULL,'2026-12-02','2026-12-04','2026-12-09','2026-11-23 07:57:22.192129','2026-12-01 22:56:13.935891');
+INSERT INTO "ipos" VALUES(60,'a-j-packaging','A J Packaging','sme','open',175,180,NULL,'2026-12-01','2026-12-03','2026-12-08','2026-11-23 07:57:22.195644','2026-12-01 22:56:13.932460');
+INSERT INTO "ipos" VALUES(61,'matangi-rubber','Matangi Rubber','mainboard','open',163,172,NULL,'2026-12-01','2026-12-03','2026-12-08','2026-11-23 07:57:22.196707','2026-12-01 22:56:13.933094');
 INSERT INTO "ipos" VALUES(62,'paramount-dye-tec','Paramount Dye Tec','mainboard','closed',111,117,NULL,NULL,'2026-10-03',NULL,'2026-11-23 07:57:22.232557','2026-11-23 07:57:22.232656');
-INSERT INTO "ipos" VALUES(63,'airpro-technology','Airpro Technology','sme','open',99,99,NULL,'2026-11-27','2026-12-01','2026-12-04','2026-11-24 04:53:20.777296','2026-12-01 02:49:09.700247');
-INSERT INTO "ipos" VALUES(64,'swara-baby-products','Swara Baby Products','mainboard','upcoming',105,111,NULL,'2026-12-02','2026-12-04','2026-12-09','2026-11-27 14:06:20.677417','2026-12-01 02:49:09.701626');
-INSERT INTO "ipos" VALUES(65,'vishwas-refoils-and-consumer','Vishwas Refoils & Consumer','sme','upcoming',85,90,NULL,'2026-12-03','2026-12-07','2026-12-10','2026-11-27 14:06:20.681237','2026-12-01 02:49:09.703275');
-INSERT INTO "ipos" VALUES(66,'encube-ethicals','Encube Ethicals','mainboard','upcoming',625,657,NULL,'2026-12-03','2026-12-07','2026-12-10','2026-11-30 11:59:31.610370','2026-12-01 02:49:09.702844');
-INSERT INTO "ipos" VALUES(67,'shreyas-fabtech','Shreyas Fabtech','sme','upcoming',66,70,NULL,'2026-12-07','2026-12-09',NULL,'2026-11-30 11:59:31.645138','2026-12-01 02:49:09.703980');
+INSERT INTO "ipos" VALUES(63,'airpro-technology','Airpro Technology','sme','closed',99,99,NULL,'2026-11-27','2026-12-01','2026-12-04','2026-11-24 04:53:20.777296','2026-12-01 22:56:13.941589');
+INSERT INTO "ipos" VALUES(64,'swara-baby-products','Swara Baby Products','mainboard','open',105,111,NULL,'2026-12-02','2026-12-04','2026-12-09','2026-11-27 14:06:20.677417','2026-12-01 22:56:13.934119');
+INSERT INTO "ipos" VALUES(65,'vishwas-refoils-and-consumer','Vishwas Refoils & Consumer','sme','upcoming',85,90,NULL,'2026-12-03','2026-12-07','2026-12-10','2026-11-27 14:06:20.681237','2026-12-01 22:56:13.937798');
+INSERT INTO "ipos" VALUES(66,'encube-ethicals','Encube Ethicals','mainboard','upcoming',625,657,NULL,'2026-12-03','2026-12-07','2026-12-10','2026-11-30 11:59:31.610370','2026-12-01 22:56:13.936905');
+INSERT INTO "ipos" VALUES(67,'shreyas-fabtech','Shreyas Fabtech','sme','upcoming',66,70,NULL,'2026-12-07','2026-12-09','2026-12-14','2026-11-30 11:59:31.645138','2026-12-01 22:56:13.941199');
+INSERT INTO "ipos" VALUES(68,'shree-balajee-tapes-and-packaging','Shree Balajee Tapes & Packaging','sme','upcoming',114,114,NULL,'2026-12-04','2026-12-08','2026-12-11','2026-12-01 22:56:13.892703','2026-12-01 22:56:13.939939');
+INSERT INTO "ipos" VALUES(69,'tmc-transformers-india','Tmc Transformers','mainboard','upcoming',611,642,NULL,'2026-12-04','2026-12-08','2026-12-11','2026-12-01 22:56:13.894697','2026-12-01 22:56:13.939041');
 CREATE TABLE market_observations (
 	id INTEGER NOT NULL, 
 	index_name VARCHAR(32) NOT NULL, 
@@ -2630,6 +2658,9 @@ INSERT INTO "subscription_observations" VALUES(182,63,'iporise','2026-11-30 11:5
 INSERT INTO "subscription_observations" VALUES(183,58,'iporise','2026-11-30 11:59:02.216031',1.77,2.97,7.3,3.1,'https://www.iporise.com/ipo/foodlink-fb-holdings-india-ipo/subscription','2026-11-30 11:59:31.629476');
 INSERT INTO "subscription_observations" VALUES(184,63,'iporise','2026-11-30 12:30:00.000000',NULL,0.6,1.45,1.02,'https://www.iporise.com/ipo/airpro-technology-ipo/subscription','2026-12-01 02:49:09.690951');
 INSERT INTO "subscription_observations" VALUES(185,58,'iporise','2026-11-30 12:30:00.000000',1.77,2.97,7.3,3.1,'https://www.iporise.com/ipo/foodlink-fb-holdings-india-ipo/subscription','2026-12-01 02:49:09.694728');
+INSERT INTO "subscription_observations" VALUES(186,60,'iporise','2026-12-01 12:30:00.000000',11.65,2,2.55,5,'https://www.iporise.com/ipo/a-j-packaging-ipo/subscription','2026-12-01 22:56:13.915370');
+INSERT INTO "subscription_observations" VALUES(187,63,'iporise','2026-12-01 12:30:00.000000',NULL,1.3,2.5,1.9,'https://www.iporise.com/ipo/airpro-technology-ipo/subscription','2026-12-01 22:56:13.917502');
+INSERT INTO "subscription_observations" VALUES(188,61,'iporise','2026-12-01 12:30:00.000000',10.52,11.39,8.33,9.61,'https://www.iporise.com/ipo/matangi-rubber-ipo/subscription','2026-12-01 22:56:13.918352');
 CREATE INDEX ix_ipos_status ON ipos (status);
 CREATE UNIQUE INDEX ix_ipos_slug ON ipos (slug);
 CREATE INDEX ix_market_observations_index_name ON market_observations (index_name);
