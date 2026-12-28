@@ -3039,6 +3039,7 @@ INSERT INTO "gmp_observations" VALUES(3025,101,'ipocracker','2026-12-27 10:59:00
 INSERT INTO "gmp_observations" VALUES(3026,109,'ipocracker','2026-12-27 16:28:00.000000',61.5,'https://ipocracker.com/ipo-gmp/shriram-food-industry','2026-12-27 17:01:38.231720');
 INSERT INTO "gmp_observations" VALUES(3027,105,'ipocracker','2026-12-27 15:56:00.000000',151.5,'https://ipocracker.com/ipo-gmp/supreet-chemicals','2026-12-27 17:01:38.234374');
 INSERT INTO "gmp_observations" VALUES(3028,96,'ipocracker','2026-12-27 15:56:00.000000',789,'https://ipocracker.com/ipo-gmp/anjali-labtech','2026-12-27 17:01:38.241809');
+INSERT INTO "gmp_observations" VALUES(3029,108,'ipocracker','2026-12-28 01:27:00.000000',123,'https://ipocracker.com/ipo-gmp/conceptia-technologies','2026-12-28 07:07:57.047169');
 CREATE TABLE ipos (
 	id INTEGER NOT NULL, 
 	slug VARCHAR(180) NOT NULL, 
@@ -3148,24 +3149,24 @@ INSERT INTO "ipos" VALUES(90,'dasra-healthcare','Dasra Healthcare','sme','closed
 INSERT INTO "ipos" VALUES(91,'paptech-corp','Paptech Corp','sme','closed',95,100,NULL,'2026-12-15','2026-12-17','2026-12-22','2026-12-11 06:00:54.099798','2026-12-21 15:54:41.575300');
 INSERT INTO "ipos" VALUES(92,'sillverton-industries','Sillverton Industries','mainboard','closed',68,72,NULL,'2026-12-16','2026-12-18','2026-12-23','2026-12-11 06:00:54.103697','2026-12-22 16:00:11.600571');
 INSERT INTO "ipos" VALUES(93,'appl-containers','Appl Containers','mainboard','closed',774,819,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-11 06:00:54.105335','2026-12-23 11:42:09.833243');
-INSERT INTO "ipos" VALUES(94,'ndr-invit-trust-invit','NDR InvIT Trust','mainboard','closed',144,145,NULL,'2026-12-18','2026-12-22','2026-12-31','2026-12-11 23:47:51.064357','2026-12-27 22:32:40.431924');
+INSERT INTO "ipos" VALUES(94,'ndr-invit-trust-invit','NDR InvIT Trust','mainboard','closed',144,145,NULL,'2026-12-18','2026-12-22','2026-12-31','2026-12-11 23:47:51.064357','2026-12-28 07:07:57.051384');
 INSERT INTO "ipos" VALUES(95,'ujin-pharma','Ujin Pharma','mainboard','closed',145,153,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-12 14:57:54.831227','2026-12-23 11:42:09.833940');
 INSERT INTO "ipos" VALUES(96,'anjali-labtech','Anjali Labtech','mainboard','closed',512,539,NULL,'2026-12-18','2026-12-22','2026-12-28','2026-12-13 06:32:48.039789','2026-12-27 17:01:38.241084');
 INSERT INTO "ipos" VALUES(97,'carlsberg-india','Carlsberg India','mainboard','closed',404,425,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-13 06:32:48.041513','2026-12-23 11:42:09.832599');
 INSERT INTO "ipos" VALUES(98,'hotel-polo-towers','Hotel Polo Towers','mainboard','closed',255,268,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-13 06:32:48.043480','2026-12-23 11:42:09.834377');
 INSERT INTO "ipos" VALUES(99,'apar-advertisers','Apar Advertisers','sme','closed',71,75,NULL,'2026-12-18','2026-12-22','2026-12-28','2026-12-14 14:39:29.590810','2026-12-27 17:01:38.238384');
 INSERT INTO "ipos" VALUES(100,'harit-industries','Harit Industries','sme','closed',114,120,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-14 14:39:29.595624','2026-12-23 11:42:09.834634');
-INSERT INTO "ipos" VALUES(101,'transline-technologies','Transline Technologies','mainboard','open',265,280,NULL,'2026-12-28','2026-12-30','2027-01-04','2026-12-15 12:53:47.687510','2026-12-27 22:32:40.421958');
-INSERT INTO "ipos" VALUES(102,'ecofuel-systems-india','Ecofuel Systems','sme','closed',102,108,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.796418','2026-12-27 22:32:40.430510');
-INSERT INTO "ipos" VALUES(103,'neptune-holidays','Neptune Holidays','sme','closed',68,72,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.798774','2026-12-27 22:32:40.428275');
-INSERT INTO "ipos" VALUES(104,'sagar-defence-engineering','Sagar Defence Engineering','mainboard','closed',92,98,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.125418','2026-12-27 22:32:40.427744');
-INSERT INTO "ipos" VALUES(105,'supreet-chemicals','Supreet Chemicals','mainboard','closed',134,142,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.127743','2026-12-27 22:32:40.426979');
-INSERT INTO "ipos" VALUES(106,'krishna-buildspace','Krishna Buildspace','mainboard','closed',129,136,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.129083','2026-12-27 22:32:40.426284');
-INSERT INTO "ipos" VALUES(107,'maharaja-polyfab','Maharaja Polyfab','sme','closed',84,84,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-17 08:41:05.385604','2026-12-27 22:32:40.427436');
-INSERT INTO "ipos" VALUES(108,'conceptia-technologies','Conceptia Technologies','sme','open',77,81,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-21 05:59:24.133040','2026-12-27 22:32:40.424282');
-INSERT INTO "ipos" VALUES(109,'shriram-food-industry','Shriram Food Industry','mainboard','open',52,57,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.253654','2026-12-27 22:32:40.424965');
-INSERT INTO "ipos" VALUES(110,'oswal-cables','Oswal Cables','mainboard','open',100,106,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.255874','2026-12-27 22:32:40.425482');
-INSERT INTO "ipos" VALUES(111,'utazzo-services','Utazzo Services','sme','open',63,63,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-23 11:42:09.827940','2026-12-27 22:32:40.425983');
+INSERT INTO "ipos" VALUES(101,'transline-technologies','Transline Technologies','mainboard','open',265,280,NULL,'2026-12-28','2026-12-30','2027-01-04','2026-12-15 12:53:47.687510','2026-12-28 07:07:57.043318');
+INSERT INTO "ipos" VALUES(102,'ecofuel-systems-india','Ecofuel Systems','sme','closed',102,108,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.796418','2026-12-28 07:07:57.050008');
+INSERT INTO "ipos" VALUES(103,'neptune-holidays','Neptune Holidays','sme','closed',68,72,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.798774','2026-12-28 07:07:57.048850');
+INSERT INTO "ipos" VALUES(104,'sagar-defence-engineering','Sagar Defence Engineering','mainboard','closed',92,98,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.125418','2026-12-28 07:07:57.047532');
+INSERT INTO "ipos" VALUES(105,'supreet-chemicals','Supreet Chemicals','mainboard','closed',134,142,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.127743','2026-12-28 07:07:57.048288');
+INSERT INTO "ipos" VALUES(106,'krishna-buildspace','Krishna Buildspace','mainboard','closed',129,136,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.129083','2026-12-28 07:07:57.047936');
+INSERT INTO "ipos" VALUES(107,'maharaja-polyfab','Maharaja Polyfab','sme','closed',84,84,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-17 08:41:05.385604','2026-12-28 07:07:57.048637');
+INSERT INTO "ipos" VALUES(108,'conceptia-technologies','Conceptia Technologies','sme','open',77,81,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-21 05:59:24.133040','2026-12-28 07:07:57.046316');
+INSERT INTO "ipos" VALUES(109,'shriram-food-industry','Shriram Food Industry','mainboard','open',52,57,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.253654','2026-12-28 07:07:57.045154');
+INSERT INTO "ipos" VALUES(110,'oswal-cables','Oswal Cables','mainboard','open',100,106,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.255874','2026-12-28 07:07:57.045674');
+INSERT INTO "ipos" VALUES(111,'utazzo-services','Utazzo Services','sme','open',63,63,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-23 11:42:09.827940','2026-12-28 07:07:57.046073');
 CREATE TABLE market_observations (
 	id INTEGER NOT NULL, 
 	index_name VARCHAR(32) NOT NULL, 
@@ -3297,6 +3298,8 @@ INSERT INTO "market_observations" VALUES(116,'NIFTY 50','yahoo-finance','2026-12
 INSERT INTO "market_observations" VALUES(117,'SENSEX','yahoo-finance','2026-12-23 03:45:00.000000',82965.33,-0.37523796852511271,'https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=10d&interval=1d','2026-12-23 11:42:09.838012');
 INSERT INTO "market_observations" VALUES(118,'NIFTY 50','yahoo-finance','2026-12-24 03:45:00.000000',25278.7,-0.96881610906526683,'https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=10d&interval=1d','2026-12-24 09:04:53.794650');
 INSERT INTO "market_observations" VALUES(119,'SENSEX','yahoo-finance','2026-12-24 03:45:00.000000',82244.38,-0.8689774391302969,'https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=10d&interval=1d','2026-12-24 09:04:53.796270');
+INSERT INTO "market_observations" VALUES(120,'NIFTY 50','yahoo-finance','2026-12-28 03:45:00.000000',25304.65,0.095924115124760678,'https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=10d&interval=1d','2026-12-28 07:07:57.053093');
+INSERT INTO "market_observations" VALUES(121,'SENSEX','yahoo-finance','2026-12-28 03:45:00.000000',82205.05,0.031455648144542658,'https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=10d&interval=1d','2026-12-28 07:07:57.054123');
 CREATE TABLE subscription_observations (
 	id INTEGER NOT NULL, 
 	ipo_id INTEGER NOT NULL, 
