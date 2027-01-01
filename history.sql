@@ -3171,18 +3171,18 @@ INSERT INTO "ipos" VALUES(97,'carlsberg-india','Carlsberg India','mainboard','cl
 INSERT INTO "ipos" VALUES(98,'hotel-polo-towers','Hotel Polo Towers','mainboard','closed',255,268,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-13 06:32:48.043480','2026-12-23 11:42:09.834377');
 INSERT INTO "ipos" VALUES(99,'apar-advertisers','Apar Advertisers','sme','closed',71,75,NULL,'2026-12-18','2026-12-22','2026-12-28','2026-12-14 14:39:29.590810','2026-12-27 17:01:38.238384');
 INSERT INTO "ipos" VALUES(100,'harit-industries','Harit Industries','sme','closed',114,120,NULL,'2026-12-17','2026-12-21','2026-12-24','2026-12-14 14:39:29.595624','2026-12-23 11:42:09.834634');
-INSERT INTO "ipos" VALUES(101,'transline-technologies','Transline Technologies','mainboard','closed',265,280,NULL,'2026-12-28','2026-12-30','2027-01-04','2026-12-15 12:53:47.687510','2027-01-01 07:24:02.746997');
+INSERT INTO "ipos" VALUES(101,'transline-technologies','Transline Technologies','mainboard','closed',265,280,NULL,'2026-12-28','2026-12-30','2027-01-04','2026-12-15 12:53:47.687510','2027-01-01 16:50:52.503719');
 INSERT INTO "ipos" VALUES(102,'ecofuel-systems-india','Ecofuel Systems','sme','closed',102,108,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.796418','2026-12-28 07:07:57.050008');
 INSERT INTO "ipos" VALUES(103,'neptune-holidays','Neptune Holidays','sme','closed',68,72,NULL,'2026-12-21','2026-12-23','2026-12-29','2026-12-16 07:05:07.798774','2026-12-28 07:07:57.048850');
 INSERT INTO "ipos" VALUES(104,'sagar-defence-engineering','Sagar Defence Engineering','mainboard','closed',92,98,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.125418','2026-12-29 12:54:11.318342');
 INSERT INTO "ipos" VALUES(105,'supreet-chemicals','Supreet Chemicals','mainboard','closed',134,142,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.127743','2026-12-29 12:54:11.319617');
 INSERT INTO "ipos" VALUES(106,'krishna-buildspace','Krishna Buildspace','mainboard','closed',129,136,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-16 19:02:28.129083','2026-12-29 12:54:11.318975');
 INSERT INTO "ipos" VALUES(107,'maharaja-polyfab','Maharaja Polyfab','sme','closed',84,84,NULL,'2026-12-22','2026-12-24','2026-12-30','2026-12-17 08:41:05.385604','2026-12-29 12:54:11.320231');
-INSERT INTO "ipos" VALUES(108,'conceptia-technologies','Conceptia Technologies','sme','closed',77,81,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-21 05:59:24.133040','2027-01-01 07:24:02.745659');
-INSERT INTO "ipos" VALUES(109,'shriram-food-industry','Shriram Food Industry','mainboard','closed',52,57,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.253654','2027-01-01 07:24:02.747728');
-INSERT INTO "ipos" VALUES(110,'oswal-cables','Oswal Cables','mainboard','closed',100,106,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.255874','2027-01-01 07:24:02.748347');
-INSERT INTO "ipos" VALUES(111,'utazzo-services','Utazzo Services','sme','upcoming',63,63,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-23 11:42:09.827940','2027-01-01 07:24:02.745024');
-INSERT INTO "ipos" VALUES(112,'nexa-defence-i','Nexa Defence (I)','sme','upcoming',119,125,NULL,'2027-01-07','2027-01-11',NULL,'2026-12-31 09:40:40.849070','2027-01-01 07:24:02.743147');
+INSERT INTO "ipos" VALUES(108,'conceptia-technologies','Conceptia Technologies','sme','closed',77,81,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-21 05:59:24.133040','2027-01-01 16:50:52.502745');
+INSERT INTO "ipos" VALUES(109,'shriram-food-industry','Shriram Food Industry','mainboard','closed',52,57,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.253654','2027-01-01 16:50:52.504241');
+INSERT INTO "ipos" VALUES(110,'oswal-cables','Oswal Cables','mainboard','closed',100,106,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-22 06:53:40.255874','2027-01-01 16:50:52.504726');
+INSERT INTO "ipos" VALUES(111,'utazzo-services','Utazzo Services','sme','upcoming',63,63,NULL,'2026-12-28','2026-12-30',NULL,'2026-12-23 11:42:09.827940','2027-01-01 16:50:52.502327');
+INSERT INTO "ipos" VALUES(112,'nexa-defence-i','Nexa Defence (I)','sme','upcoming',119,125,NULL,'2027-01-07','2027-01-11',NULL,'2026-12-31 09:40:40.849070','2027-01-01 16:50:52.500175');
 CREATE TABLE market_observations (
 	id INTEGER NOT NULL, 
 	index_name VARCHAR(32) NOT NULL, 
